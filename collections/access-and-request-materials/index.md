@@ -61,9 +61,9 @@ We will work with you to help identify the resources best suited to your informa
 
 ## Scheduling an Appointment
 
-The RAC Reading Room is open Tuesday through Friday from 9:30 am to 5:00 pm from October 1 – March 31, and Monday through Friday from 9:30 am to 5:00 pm April 1 – September 30, except for [designated holidays](holiday-schedule/).
+The RAC Reading Room is open Tuesday through Friday from 9:30 am to 4:45 pm from October 1 – March 31, and Monday through Friday from 9:30 am to 4:45 pm April 1 – September 30, except for [designated holidays](holiday-schedule/).
 
-Appointments are required to conduct in-person research in the Archive Center’s Reading Room.  To reserve an appointment, please use the “Appointments” tab in your [RACcess](https://raccess.rockarch.org) account to schedule your research day(s) at the Archive Center.  Reservations must be made at least three days prior to your start date.  Reading Room appointments reserve you a desk for the entire day (9:30-5:00), you may arrive or depart at any time during those hours.  
+Appointments are required to conduct in-person research in the Archive Center’s Reading Room.  To reserve an appointment, please use the “Appointments” tab in your [RACcess](https://raccess.rockarch.org) account to schedule your research day(s) at the Archive Center.  Reservations must be made at least three days prior to your start date.  Reading Room appointments reserve you a desk for the entire day (9:30-4:45), you may arrive or depart at any time during those hours.  
 
 If you have any questions about the Reading Room reservation procedures, please contact an archivist at [archive@rockarch.org](mailto:archive@rockarch.org).  
 
@@ -105,7 +105,7 @@ We have scheduled materials delivery times based on the following schedule.
     <tbody>
         <tr>
             <th scope="row">9:30 am (material available on arrival)</th>
-            <td>5:00 pm the previous business day</td>
+            <td>4:45 pm the previous business day</td>
         </tr>
         <tr>
             <th scope="row">11:30 am</th>
