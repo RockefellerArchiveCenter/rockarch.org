@@ -9,9 +9,6 @@ permalink: /about-us/board-and-staff/
 **Greg Avis**  
 Founding Partner, Summit Partners
 
-**Joseph Betancourt**  
-President, The Commonwealth Fund
-
 **Meredith Evans**  
 Director, Jimmy Carter Presidential Library and Museum
 
@@ -38,9 +35,6 @@ President, The Rockefeller Foundation
 
 **James Shulman**  
 President, Rockefeller Archive Center
-
-**Megan Sniffin-Marinoff**  
-Former University Archivist, Harvard University Archives
 
 **Ian Solomon**  
 President, Rockefeller Brothers Fund
@@ -69,8 +63,6 @@ Senior Fellow, American Enterprise Institute
 **Sarah Beck**, Digitization Program Manager, Access  
 
 **Amy Berish**, Archivist, Processing  
-
-**Monica Blank**, Archivist, Access  
 
 **Andrea Cadornigara**, Program Associate, CCIP  
 
